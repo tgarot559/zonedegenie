@@ -30,9 +30,18 @@
   .resa{padding:40px 0 8px}
   .resa h2{font-family:"Playfair Display",serif;color:var(--marine);font-size:1.6rem;text-align:center;margin-bottom:8px}
   .offert{text-align:center;font-weight:700;color:var(--marine);margin-bottom:20px}
-  .calbox{background:#fff;border:1px solid #ddd3b8;border-radius:14px;padding:10px;min-height:560px}
-  .repli{text-align:center;margin:14px 0 30px;font-size:.98rem}
-  .repli a{color:var(--marine);font-weight:700}
+  .intro{max-width:620px;margin:0 auto 22px;text-align:center;font-size:1.05rem}
+  .formbox{background:#fff;border:1px solid #ddd3b8;border-radius:14px;padding:26px 24px;max-width:620px;margin:0 auto}
+  .formbox label{display:block;font-weight:700;color:var(--marine);margin:14px 0 6px}
+  .formbox label:first-child{margin-top:0}
+  .formbox input[type=text],.formbox input[type=email],.formbox input[type=tel]{width:100%;padding:11px 12px;border:1px solid #c9c0a4;border-radius:8px;font:inherit;background:#fffdf8}
+  .formbox fieldset{border:0;margin:16px 0 6px;padding:0}
+  .formbox legend{font-weight:700;color:var(--marine);margin-bottom:8px}
+  .formbox .radios{display:flex;gap:10px;flex-wrap:wrap}
+  .formbox .radios label{display:inline-flex;align-items:center;gap:6px;font-weight:400;color:var(--encre);margin:0;border:1px solid #c9c0a4;border-radius:999px;padding:9px 16px;cursor:pointer}
+  .formbox button{display:block;width:100%;margin-top:20px;padding:13px 18px;border:0;border-radius:999px;background:var(--dore);color:var(--marine);font:inherit;font-weight:700;cursor:pointer}
+  .formbox button:hover{background:#d4b478}
+  .reassure{text-align:center;font-size:.95rem;color:#6b6455;margin-top:16px}
   .portes{padding:26px 0 46px}
   .portes h2{font-family:"Playfair Display",serif;color:var(--marine);font-size:1.45rem;text-align:center;margin-bottom:20px}
   .grille{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -52,6 +61,7 @@
   </div>
 </header>
 
+
 <section class="hero">
   <div class="wrap">
     <h1>Ce que vous faites facilement peut vous faire réussir.</h1>
@@ -65,6 +75,7 @@
   </div>
 </section>
 
+
 <section class="espace">
   <div class="wrap">
     <h2>Un espace à part</h2>
@@ -74,26 +85,41 @@
   </div>
 </section>
 
+
 <section class="resa">
   <div class="wrap">
-    <h2>Réservez votre échange</h2>
+    <h2>Demandez votre échange</h2>
     <p class="offert">Échange offert — sans paiement.</p>
-    <div class="calbox">
-      <div style="width:100%;height:100%;overflow:scroll;min-height:540px" id="my-cal-inline"></div>
-      <script type="text/javascript">
-        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-        Cal("init", {origin:"https://cal.com"});
-        Cal("inline", {
-          elementOrSelector:"#my-cal-inline",
-          config: {"layout":"month_view"},
-          calLink: "thierrygarot17/echange-personnel-methode-des-5-r",
-        });
-        Cal("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-      </script>
+    <p class="intro">Je prends ces échanges les après-midis — lundi, mardi, mercredi et vendredi. Indiquez le créneau qui vous arrange : je vous confirme personnellement.</p>
+    <div class="formbox">
+      <form method="POST" action="https://56ce86e8.sibforms.com/serve/MUIFAFJOLc9BINFijWXNa34mJnySUZ0ACfglnRqkJIH4dU5rAmxCXq8-9qk6Cn-nNAA3vZvPUH_4Mi2tUsMEf41YsSe9yANQotiFzaaoJwhoBir5qperQehSyGXx94uZDfLuAovVbyg-P7whdx3Z3hGReudC8YMcJ_5XQfz8pVn9mlmPvsVEVjxkR6LyuNe0rYKCTGYQRZ-h1fVDdA==">
+        <label for="firstname">Prénom</label>
+        <input type="text" id="firstname" name="PRENOM" autocomplete="given-name" required>
+        <label for="lastname">Nom</label>
+        <input type="text" id="lastname" name="NOM" autocomplete="family-name" required>
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="EMAIL" autocomplete="email" required>
+        <label for="phone">Téléphone</label>
+        <input type="tel" id="phone" name="TELEPHONE" autocomplete="tel" required>
+        <fieldset>
+          <legend>Votre créneau privilégié</legend>
+          <div class="radios">
+            <label><input type="radio" name="CRENEAU" value="Matin" required>Matin</label>
+            <label><input type="radio" name="CRENEAU" value="Après-midi">Après-midi</label>
+            <label><input type="radio" name="CRENEAU" value="Soir">Soir</label>
+          </div>
+        </fieldset>
+        <label for="sujet">Votre sujet en une phrase — et un autre créneau si vous en avez un</label>
+        <input type="text" id="sujet" name="SUJET" placeholder="Ex. : je veux lancer mon offre, je ne sais pas par où commencer">
+        <input type="hidden" name="email_address_check" value="">
+        <input type="hidden" name="locale" value="fr">
+        <button type="submit">Demander mon rendez-vous</button>
+      </form>
+      <p class="reassure">Réponse personnelle sous 24 h ouvrées. Vos coordonnées ne servent qu'à cet échange.</p>
     </div>
-    <p class="repli">Le calendrier ne s'affiche pas ? <a href="https://cal.com/thierrygarot17/echange-personnel-methode-des-5-r">Ouvrez la page de réservation</a>.</p>
   </div>
 </section>
+
 
 <section class="portes">
   <div class="wrap">
@@ -117,6 +143,7 @@
     </div>
   </div>
 </section>
+
 
 <footer>
   <div class="wrap">Thierry Garot · Votre Zone de Génie — Ce que vous faites facilement peut vous faire réussir.</div>
