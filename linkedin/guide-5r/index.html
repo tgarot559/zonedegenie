@@ -12,47 +12,47 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#131f3d;--blue-dark:#0e1830;--yellow:#f5a83d;--orange-dark:#e07b2a;--ink:#131f3d;--muted:#5c5c66;--line:#e3dcc9;--card:#ffffff;--bg:#f6f1e6;}
-*{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);}
-.wrap{max-width:680px;margin:0 auto;padding:0 20px;}
-header{background:var(--blue);color:#fff;padding:42px 0 34px;}
-header .kicker{color:var(--yellow);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;}
-h1{font-family:'Playfair Display',Georgia,serif;font-weight:800;line-height:1.05;font-size:2.6rem;margin-top:12px;}
-h1 em{color:var(--yellow);font-style:normal;}
-header p{color:#f6f1e6;font-size:1.05rem;line-height:1.6;margin-top:14px;}
-.proof{margin-top:18px;font-weight:600;}
-.proofline{margin-top:8px;color:#e6e6f5;font-size:.95rem;}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 24px;margin:28px 0;box-shadow:0 2px 10px rgba(19,31,61,.06);}
-.card h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;color:var(--blue);font-size:1.45rem;line-height:1.3;}
-.card p{margin-top:10px;line-height:1.6;}
-.steps{list-style:none;margin-top:18px;}
-.steps li{padding:14px 0 14px 52px;position:relative;line-height:1.55;border-top:1px solid var(--line);}
-.steps li:first-child{border-top:0;}
-.steps li::before{content:counter(step);counter-increment:step;position:absolute;left:0;top:14px;width:34px;height:34px;border-radius:50%;background:var(--blue);color:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:700;}
-.steps{counter-reset:step;}
-.steps b{color:var(--blue);}
-form{display:grid;gap:12px;margin-top:20px;}
-label{font-weight:700;font-size:.95rem;}
-input{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:1rem;font-family:inherit;}
-input:focus{outline:3px solid rgba(245,168,61,.45);border-color:var(--blue);}
-button{background:var(--yellow);color:#182242;border:0;border-radius:12px;padding:16px 20px;font-weight:700;font-size:1.05rem;cursor:pointer;}
-button:hover{background:var(--orange-dark);color:#fff;}
-.fine{font-size:.85rem;color:var(--muted);line-height:1.5;margin-top:6px;}
-.door{background:var(--blue);color:#fff;border-radius:16px;padding:24px;margin-bottom:28px;}
-.door p{line-height:1.6;}
-.door a{display:inline-block;margin-top:14px;background:var(--yellow);color:#182242;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:12px;}
-.door a:hover{background:var(--orange-dark);color:#fff;}
-footer{color:var(--muted);font-size:.85rem;padding:0 0 36px;text-align:center;}
-footer a{color:var(--blue);}
-@media(max-width:560px){h1{font-size:2rem;}.card{padding:22px 18px;}}
+:root{ --blue:#131f3d; --blue-dark:#0e1830; --yellow:#f5a83d; --orange-dark:#e07b2a; --ink:#131f3d; --muted:#5c5c66; --line:#e3dcc9; --card:#ffffff; --bg:#f6f1e6; }
+*{ box-sizing:border-box; margin:0; padding:0; }
+body{ font-family:'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+.wrap{ max-width:680px; margin:0 auto; padding:0 20px; }
+header{ background:var(--blue); color:#fff; padding:42px 0 34px; }
+header .kicker{ color:var(--yellow); font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:.8rem; }
+h1{ font-family:'Playfair Display', Georgia, serif; font-weight:800; line-height:1.05; font-size:2.6rem; margin-top:12px; }
+h1 em{ color:var(--yellow); font-style:normal; }
+header p{ color:#f6f1e6; font-size:1.05rem; line-height:1.6; margin-top:14px; }
+.proof{ margin-top:18px; font-weight:600; }
+.proofline{ margin-top:8px; color:#e6e6f5; font-size:.95rem; }
+.card{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; margin:28px 0; box-shadow:0 2px 10px rgba(19,31,61,.06); }
+.card h2{ font-family:'Playfair Display', Georgia, serif; font-weight:700; color:var(--blue); font-size:1.45rem; line-height:1.3; }
+.card p{ margin-top:10px; line-height:1.6; }
+.steps{ list-style:none; margin-top:18px; }
+.steps li{ padding:14px 0 14px 52px; position:relative; line-height:1.55; border-top:1px solid var(--line); }
+.steps li:first-child{ border-top:0; }
+.steps li::before{ content:counter(step); counter-increment:step; position:absolute; left:0; top:14px; width:34px; height:34px; border-radius:50%; background:var(--blue); color:var(--yellow); display:flex; align-items:center; justify-content:center; font-weight:700; }
+.steps{ counter-reset:step; }
+.steps b{ color:var(--blue); }
+form{ display:grid; gap:12px; margin-top:20px; }
+label{ font-weight:700; font-size:.95rem; }
+input{ width:100%; padding:14px 16px; border:1px solid var(--line); border-radius:12px; font-size:1rem; font-family:inherit; background:#fff; }
+input:focus{ outline:3px solid rgba(245,168,61,.45); border-color:var(--blue); }
+button{ background:var(--yellow); color:#182242; border:0; border-radius:12px; padding:16px 20px; font-weight:700; font-size:1.05rem; cursor:pointer; font-family:inherit; }
+button:hover{ background:var(--orange-dark); color:#fff; }
+.fine{ font-size:.85rem; color:var(--muted); line-height:1.5; margin-top:6px; }
+.door{ background:var(--blue); color:#fff; border-radius:16px; padding:24px; margin-bottom:28px; }
+.door p{ line-height:1.6; }
+.door a{ display:inline-block; margin-top:14px; background:var(--yellow); color:#182242; font-weight:700; text-decoration:none; padding:12px 18px; border-radius:12px; }
+.door a:hover{ background:var(--orange-dark); color:#fff; }
+footer{ color:var(--muted); font-size:.85rem; padding:0 0 36px; text-align:center; }
+footer a{ color:var(--blue); }
+@media(max-width:560px){ h1{ font-size:2rem; } .card{ padding:22px 18px; } }
 </style>
 </head>
 <body>
 <header>
 <div class="wrap">
 <p class="kicker">Guide gratuit&middot;La M&eacute;thode des 5 R</p>
-<h1>Recevez le guide gratuit<em>de la M&eacute;thode des 5&nbsp;R</em></h1>
+<h1>Recevez le guide gratuit <em>de la M&eacute;thode des 5&nbsp;R</em></h1>
 <p>Je l&egrave;ve le frein qui vous emp&ecirc;che d&rsquo;avancer. D&eacute;couvrez votre zone de g&eacute;nie et transformez-la en valeur, en clients, en revenus.</p>
 <p class="proof">&ldquo;Et si ce que vous faites facilement &eacute;tait la cl&eacute; de votre r&eacute;ussite ?&rdquo;</p>
 <p class="proofline">Thierry Garot&middot;Votre Zone de G&eacute;nie</p>
@@ -60,8 +60,9 @@ footer a{color:var(--blue);}
 </header>
 <main class="wrap">
 <section class="card">
-<h2>Ce que vous allez d&eacute;couvrir dans ce guide</h2>
-<p>Un chemin en 5 &eacute;tapes, pour passer de ce que vous savez faire &agrave; ce que les autres sont pr&ecirc;ts &agrave; payer.</p>
+<h2>Vous n&rsquo;avez pas de probl&egrave;me de talent. Vous avez un probl&egrave;me de clart&eacute;.</h2>
+<p>Vous savez faire beaucoup de choses. Trop, peut-&ecirc;tre. Et c&rsquo;est pr&eacute;cis&eacute;ment ce qui vous emp&ecirc;che de choisir, de vous positionner, de vendre ce que vous faites le mieux.</p>
+<p>Ce guide vous aide &agrave; nommer votre zone de g&eacute;nie et &agrave; la transformer en offre claire, avec une m&eacute;thode simple en 5 &eacute;tapes.</p>
 <ol class="steps">
 <li><b>Rep&eacute;rer</b> &mdash; les moments o&ugrave; tout vous para&icirc;t simple.</li>
 <li><b>Reconna&icirc;tre</b> &mdash; la valeur que les autres y voient.</li>
@@ -72,7 +73,7 @@ footer a{color:var(--blue);}
 </section>
 <section class="card">
 <h2>Recevez le guide par e-mail</h2>
-<p>Remplissez ce formulaire et recevez imm&eacute;diatement le guide &laquo;&nbsp;La M&eacute;thode des 5&nbsp;R&nbsp;&raquo; par e-mail.</p>
+<p>Remplissez ce formulaire et recevez imm&eacute;diatement le guide PDF de la M&eacute;thode des 5&nbsp;R.</p>
 <p>Par Thierry Garot — plus de 1 000 entreprises accompagnées, 30 ans d'écoute et de conseils.</p>
 <form method="post" action="https://56ce86e8.sibforms.com/serve/MUIFABwZ1hsmUnuxQ9IgR0tOuYq6Tf0BS1Mvs2UW1eVX-p51Y28IIj8G6xVqcQXPNiSmlfPMhnm3Z92NLIJVDd2BEuaKjzwMHv2XG-TwoZi5dj2T1B6YRGnvF0P2t01MZsyDf1riLoWD7a9VGDk6GQ-Ct9CGYDluU8PKLxt3Q31smA_ihI-8JujWgueqaW5meuZYOx7sQdKQvDt2gQ==">
 <label for="firstname">Pr&eacute;nom</label>
@@ -86,12 +87,12 @@ footer a{color:var(--blue);}
 </form>
 </section>
 <section class="door">
-<p><b>Ce guide est fait pour vous si&hellip;</b></p>
+<p><b>Ce guide est fait pour vous si&hellip;</b><br>Vous avez du mal &agrave; dire ce que vous faites vraiment bien. Vous h&eacute;sitez entre plusieurs offres. Vous voulez une activit&eacute; align&eacute;e avec qui vous &ecirc;tes.</p>
 <a href="https://votrezonedegenie.fr/">D&eacute;couvrir Votre Zone de G&eacute;nie &rarr;</a>
 </section>
 </main>
 <footer>
-<p>&copy; 2025 Votre Zone de G&eacute;nie &middot; <a href="/mentions-legales.html">Mentions l&eacute;gales</a></p>
+<p>&copy; 2025 Votre Zone de G&eacute;nie &middot; <a href="https://votrezonedegenie.fr/">votrezonedegenie.fr</a></p>
 </footer>
 </body>
 </html>
